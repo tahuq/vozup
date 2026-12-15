@@ -1,0 +1,4 @@
+[project]
+name = "vozup"
+version = "0.1.0"
+description = "Drive letter checks for file paths (python, single file, no dependencies)"
